@@ -1,0 +1,4 @@
+.sort { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.sort span { color: var(--mute); }
+.sort select { height: 40px; padding: 0 8px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; font-weight: 600; }
+@media (max-width: 560px) { .sort span { position: absolute; clip-path: inset(50%); } .sort select { max-width: 170px; } }

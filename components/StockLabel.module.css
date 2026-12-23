@@ -1,0 +1,4 @@
+.ok, .low, .out { font-weight: 600; font-size: 0.92rem; }
+.ok { color: var(--ok); }
+.low { color: var(--low); }
+.out { color: var(--mute); }

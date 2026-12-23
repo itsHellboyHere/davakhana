@@ -1,0 +1,11 @@
+.form { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; height: 60px; padding: 0 7px 0 18px; background: #fff; border-radius: 10px; box-shadow: inset 0 0 0 1.5px var(--ink); }
+.form:focus-within { box-shadow: inset 0 0 0 2.5px var(--cobalt); }
+.form > svg { flex: none; }
+.form input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; font-size: 1.08rem; }
+.form input::placeholder { color: var(--mute); opacity: 1; }
+.hits { position: absolute; z-index: 10; top: calc(100% + 6px); left: 0; right: 0; background: #fff; border-radius: 10px; padding: 6px; box-shadow: 0 0 0 1px var(--line), 0 18px 40px rgb(16 25 74 / 0.18); }
+.hits[hidden] { display: none; }
+.hits li { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 12px; padding: 6px 12px 6px 6px; border-radius: 6px; cursor: pointer; }
+.hits li:hover, .hits li[aria-selected='true'] { background: var(--sky-soft); }
+.hits strong { display: block; font-weight: 650; line-height: 1.2; }
+.hits small { color: var(--mute); font-size: 0.9rem; }

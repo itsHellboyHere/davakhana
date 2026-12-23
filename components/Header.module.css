@@ -1,0 +1,5 @@
+.header { position: sticky; top: 0; z-index: 20; background: var(--sky); }
+.row { display: flex; align-items: center; gap: 40px; height: 68px; }
+.nav { display: flex; gap: 28px; margin-right: auto; font-weight: 600; }
+.nav a:hover { color: var(--cobalt); }
+@media (max-width: 760px) { .row { gap: 14px; height: 60px; } .extra { display: none; } }

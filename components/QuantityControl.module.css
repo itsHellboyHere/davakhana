@@ -1,0 +1,7 @@
+.add, .stepper { width: 92px; height: 38px; border-radius: 8px; font-weight: 700; line-height: 1; flex: none; }
+.add { display: grid; place-items: center; color: var(--cobalt); box-shadow: inset 0 0 0 1.5px var(--cobalt); background: #fff; }
+.add:hover { background: var(--cobalt); color: #fff; }
+.add:disabled { color: var(--mute); box-shadow: inset 0 0 0 1.5px var(--line); background: #fff; cursor: not-allowed; }
+.stepper { display: grid; grid-template-columns: 32px 1fr 32px; align-items: center; text-align: center; background: var(--cobalt); color: #fff; }
+.stepper button { display: grid; place-items: center; height: 100%; }
+.stepper button:disabled { opacity: 0.4; cursor: not-allowed; }

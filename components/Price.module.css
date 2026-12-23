@@ -1,0 +1,4 @@
+.price { display: grid; line-height: 1.2; }
+.price strong { font-size: 1.22rem; font-weight: 750; }
+.price > span { font-size: 0.86rem; color: var(--ok); font-weight: 600; white-space: nowrap; }
+.price s { color: var(--mute); font-weight: 450; }

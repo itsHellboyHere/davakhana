@@ -1,0 +1,6 @@
+.section { display: grid; grid-template-columns: 1.2fr 1fr 1.2fr; gap: 24px 48px; align-items: start; padding-block: clamp(48px, 7vw, 88px); scroll-margin-top: 68px; font-size: 1.15rem; }
+.section address { font-style: normal; }
+.section address span { display: block; }
+.section dl div { display: flex; justify-content: space-between; gap: 16px; padding-bottom: 6px; }
+.section dd { margin: 0; font-weight: 650; }
+@media (max-width: 900px) { .section { grid-template-columns: 1fr; } }

@@ -1,0 +1,4 @@
+.footer { border-top: 1px solid var(--line); }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding-block: 28px; }
+.row p { color: var(--mute); font-size: 0.95rem; margin-right: auto; }
+.row > a:last-child { font-weight: 600; }

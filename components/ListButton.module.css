@@ -1,0 +1,5 @@
+.button { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 14px; border-radius: 8px; background: var(--ink); color: #fff; font-weight: 650; line-height: 1; white-space: nowrap; }
+.button:hover { background: var(--cobalt); }
+.count { display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; background: #ffc81f; color: var(--ink); font-size: 0.85rem; font-weight: 750; animation: pop 0.25s ease-out; }
+@media (max-width: 420px) { .button { padding: 0 10px; gap: 6px; font-size: 0.95rem; } }
+@keyframes pop { 40% { transform: scale(1.3); } }

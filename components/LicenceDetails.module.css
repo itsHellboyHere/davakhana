@@ -1,0 +1,10 @@
+.section { display: grid; grid-template-columns: 1fr 1.7fr; gap: 28px 64px; align-items: start; padding-top: clamp(48px, 7vw, 88px); scroll-margin-top: 68px; }
+.intro { margin-top: 12px; font-size: 1.1rem; max-width: 32ch; }
+.certificate { border: 1.5px solid var(--ink); border-radius: 6px; padding: clamp(20px, 3vw, 36px); outline: 1px solid var(--line); outline-offset: -9px; }
+.number span { display: block; color: var(--mute); }
+.number strong { font-size: clamp(1.4rem, 3.2vw, 2.3rem); font-weight: 750; font-stretch: 112%; line-height: 1.15; }
+.certificate dl { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 32px; margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+.certificate dt { color: var(--mute); font-size: 0.95rem; }
+.certificate dd { margin: 0; font-weight: 650; }
+@media (max-width: 900px) { .section { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .certificate dl { grid-template-columns: 1fr; } }

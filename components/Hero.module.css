@@ -1,0 +1,10 @@
+.hero { background: var(--sky); overflow: hidden; }
+.top { position: relative; z-index: 2; display: grid; grid-template-columns: 1.45fr 1fr; align-items: end; gap: 32px 72px; padding-block: clamp(32px, 6vw, 84px) clamp(28px, 4vw, 56px); }
+.top h1 { font-size: clamp(2.7rem, 6.4vw, 6rem); line-height: 0.94; font-weight: 800; font-stretch: 122%; letter-spacing: -0.035em; text-wrap: pretty; }
+.search { display: grid; gap: 16px; }
+.search > p:first-child { font-size: 1.2rem; max-width: 40ch; }
+.common { color: var(--mute); font-size: 0.98rem; }
+.common a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--cobalt); }
+.shelf { display: block; width: 100%; height: auto; }
+@media (max-width: 900px) { .top { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .shelf { height: 190px; object-fit: cover; object-position: 38% 100%; } }
