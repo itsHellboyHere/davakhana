@@ -1,0 +1,6 @@
+.row { display: grid; grid-template-columns: minmax(0, 1fr) 130px auto; align-items: center; gap: 20px; padding: 9px 0; border-top: 1px solid var(--line); }
+.note { text-align: right; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.note b { color: var(--ink); font-weight: 720; }
+.note span { color: var(--ok); font-weight: 600; }
+.note[data-down='true'] span { color: var(--low); }
+@media (max-width: 640px) { .row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; } .note { grid-column: 2; grid-row: 2; text-align: center; font-size: 0.92rem; } .row > :last-child { grid-column: 2; grid-row: 1; } .row > :first-child { grid-row: 1 / 3; } }

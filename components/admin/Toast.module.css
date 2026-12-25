@@ -1,0 +1,4 @@
+.slot { position: fixed; z-index: 60; left: 50%; bottom: 96px; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); }
+.toast { display: flex; align-items: center; gap: 20px; padding: 13px 18px; border-radius: 10px; background: var(--ink); color: #fff; font-weight: 600; animation: up 0.2s ease-out; }
+.toast button { color: #ffc81f; font-weight: 700; }
+@keyframes up { from { transform: translateY(12px); opacity: 0; } }

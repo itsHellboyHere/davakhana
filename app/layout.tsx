@@ -5,6 +5,7 @@ import { QuickViewProvider } from '@/components/QuickView';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { ListDrawer } from '@/components/ListDrawer';
+import { SiteOnly } from '@/components/SiteOnly';
 import { anek, anekExt } from './fonts';
 import './globals.css';
 
@@ -23,10 +24,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#main">Skip to content</a>
         <ListProvider>
           <QuickViewProvider>
-            <Header />
+            <SiteOnly><Header /></SiteOnly>
             <main id="main">{children}</main>
-            <Footer />
-            <ListDrawer />
+            <SiteOnly>
+              <Footer />
+              <ListDrawer />
+            </SiteOnly>
           </QuickViewProvider>
         </ListProvider>
       </body>

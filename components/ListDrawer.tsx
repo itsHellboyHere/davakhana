@@ -4,6 +4,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef } from 'react';
 import { rupees } from '@/lib/format';
+import { useInventory } from '@/lib/inventory';
+import { photoOf } from '@/lib/query';
 import { shop } from '@/lib/shop';
 import { useList } from './ListProvider';
 import { QuantityControl } from './QuantityControl';
@@ -12,6 +14,7 @@ import styles from './ListDrawer.module.css';
 
 export function ListDrawer() {
   const { items, total, open, setOpen } = useList();
+  const inventory = useInventory();
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     if (open && !ref.current?.open) ref.current?.showModal();
@@ -38,7 +41,7 @@ export function ListDrawer() {
             <ul className={styles.items}>
               {items.map((i) => (
                 <li key={i.id}>
-                  <Image src={`/packs/${i.id}.webp`} alt="" width={72} height={72} />
+                  <Image src={photoOf(inventory?.medicines.find((m) => m.id === i.id) ?? i)} alt="" width={72} height={72} />
                   <div><strong>{i.name}</strong><p>{i.strength}, {i.pack}</p><p>{rupees(i.price * i.qty)}</p></div>
                   <QuantityControl medicine={i} />
                 </li>

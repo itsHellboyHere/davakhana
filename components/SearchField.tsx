@@ -4,12 +4,15 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useId, useState } from 'react';
 import { rupees } from '@/lib/format';
+import { useInventory } from '@/lib/inventory';
+import { photoOf } from '@/lib/query';
 import { SearchIcon } from './Icons';
 import styles from './SearchField.module.css';
 
-type Entry = { id: string; name: string; strength: string; use: string; price: number };
+type Entry = { id: string; name: string; strength: string; use: string; price: number; photo?: string };
 
-export function SearchField({ index, initial }: { index: Entry[]; initial: string }) {
+export function SearchField({ index: base, initial }: { index: Entry[]; initial: string }) {
+  const index: Entry[] = useInventory()?.medicines ?? base;
   const router = useRouter();
   const listId = useId();
   const [text, setText] = useState(initial);
@@ -41,7 +44,7 @@ export function SearchField({ index, initial }: { index: Entry[]; initial: strin
       <ul id={listId} role="listbox" aria-label="Suggestions" className={styles.hits} hidden={!show}>
         {hits.map((m, i) => (
           <li key={m.id} id={`${listId}-${i}`} role="option" aria-selected={i === active} onMouseDown={(e) => { e.preventDefault(); go(m.name); }}>
-            <Image src={`/packs/${m.id}.webp`} alt="" width={48} height={48} />
+            <Image src={photoOf(m)} alt="" width={48} height={48} />
             <span><strong>{m.name} {m.strength}</strong><small>{m.use}</small></span>
             <b>{rupees(m.price)}</b>
           </li>

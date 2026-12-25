@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { categories, countIn, medicines } from '@/lib/medicines';
 import { toHref, type Query } from '@/lib/query';
+import { LiveCount } from './live/LiveCount';
 import styles from './Filters.module.css';
 
 export function Filters({ query }: { query: Query }) {
@@ -12,7 +13,7 @@ export function Filters({ query }: { query: Query }) {
         {all.map((c) => (
           <li key={c.id}>
             <Link href={to({ category: c.id })} aria-current={c.id === query.category ? 'true' : undefined} scroll={false}>
-              {c.name}<span>{c.id ? countIn(c.id) : medicines.length}</span>
+              {c.name}<span><LiveCount category={c.id} initial={c.id ? countIn(c.id) : medicines.length} /></span>
             </Link>
           </li>
         ))}

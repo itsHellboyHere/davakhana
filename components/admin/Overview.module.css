@@ -1,0 +1,2 @@
+.lists { display: grid; grid-template-columns: 1fr 1fr; gap: 48px clamp(28px, 4vw, 56px); margin: 52px 0; }
+@media (max-width: 1080px) { .lists { grid-template-columns: minmax(0, 1fr); } }

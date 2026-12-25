@@ -1,0 +1,9 @@
+.tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-bottom: 16px; }
+.search { position: relative; width: min(340px, 100%); }
+.search svg { position: absolute; left: 13px; top: 13px; pointer-events: none; }
+.search input { padding-left: 42px; }
+.views { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+.views button { padding: 8px 0; font-weight: 600; white-space: nowrap; border-bottom: 3px solid transparent; }
+.views button span { color: var(--mute); font-weight: 450; margin-left: 3px; }
+.views button:hover { color: var(--cobalt); }
+.views button[aria-pressed='true'] { color: var(--cobalt); border-color: var(--cobalt); }

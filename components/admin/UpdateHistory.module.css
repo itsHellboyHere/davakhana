@@ -1,0 +1,5 @@
+.title { font-size: 1.45rem; font-stretch: 106%; margin-bottom: 12px; }
+.rows li { display: grid; grid-template-columns: 1fr 1.6fr 220px; gap: 4px 24px; padding: 13px 0; border-top: 1px solid var(--line); }
+.rows strong { font-weight: 650; }
+.rows time { color: var(--mute); text-align: right; }
+@media (max-width: 640px) { .rows li { grid-template-columns: 1fr; } .rows time { text-align: left; } }
